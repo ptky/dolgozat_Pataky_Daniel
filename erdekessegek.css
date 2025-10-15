@@ -1,0 +1,111 @@
+body {
+    background-color: rgb(248, 235, 211);
+}
+
+main {
+    background-color: white;
+    padding: 30px;
+    width: 1000px;
+    display: grid;
+    grid-template-areas: 
+    "h h h"
+    "n n n"
+    "a a as"
+    "f f f";
+    margin:auto
+    
+}
+
+
+header {
+    grid-area: h;
+}
+
+nav {
+    grid-area: n;
+    background-color: green;
+    padding: 10px;
+    margin-bottom: 5px;
+}
+
+nav a {
+    text-decoration: none;
+    padding: 15px;
+    color: rgb(192, 233, 192)
+}
+
+article {
+    grid-area: a;
+    gap: 20px;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+h1 {
+    color: green;
+}
+
+
+aside {
+    grid-area: as;
+    gap:10px;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+footer {
+    grid-area: f;
+}
+
+img {
+    width: 100%;
+    border: solid 1px rgb(138, 129, 129);
+    padding: 5px;
+    background-color: rgb(236, 235, 231);
+}
+
+footer {
+    margin: auto;
+}
+
+
+@media screen and (max-width: 600px) {
+    main {
+        max-width: 400px;
+        grid-template-areas: 
+    "h h h"
+    "n . . "
+    "a a a"
+    "as as as"
+    "f f f";
+    grid-template-columns: 1fr;
+    }
+    nav {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    aside {
+
+        padding: 10px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    article {
+        padding: 10px;
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        margin: auto;
+    }
+
+    p {
+
+        margin:auto;
+    }
+    
+
+    
+}
